@@ -1,0 +1,11 @@
+{
+  "target_batch_size": "TARGET_FEATURE_BATCH_SIZE",
+  "probe_batch_size": "PROBE_BATCH_SIZE",
+  "pca_components": "PCA_COMPONENT_COUNT",
+  "dbscan_eps": "DBSCAN_NEIGHBORHOOD_RADIUS",
+  "dbscan_min_samples": "DBSCAN_MINIMUM_SAMPLES",
+  "iterations": "PERTURBATION_ITERATION_COUNT",
+  "epsilon": "PIXEL_PERTURBATION_BUDGET",
+  "step_size": "NORMALIZED_STEP_SIZE",
+  "pca_seed": "PCA_RANDOM_SEED_OR_NULL"
+}

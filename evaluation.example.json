@@ -1,0 +1,4 @@
+{
+  "batch_size": "EVALUATION_FEATURE_BATCH_SIZE",
+  "top_k": "GALLERY_RANK_CUTOFF"
+}
